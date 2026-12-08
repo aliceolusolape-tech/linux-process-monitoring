@@ -25,6 +25,7 @@ The following script was created:
 
 echo "Displaying running processes sorted by memory usage:"
 ps aux --sort=-%mem
+```
 
 ## How to Run the Script
 
@@ -57,4 +58,4 @@ Alice Olusolape Ilori
 
 ## Evidence
 
-![Process Monitoring Output](./evidence/process-monitoring-output)
+![Process Monitoring Output](./evidence/process-monitoring-output.png)
